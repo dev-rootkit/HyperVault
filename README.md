@@ -10,7 +10,7 @@ Hypervisor-based hidden memory dumper for Windows 10/11 x64
 [![Version](https://img.shields.io/badge/version-1.0.0-darkred.svg)]()
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-blue.svg)]()
 [![License](https://img.shields.io/badge/license-MIT-green.svg)]()
-[![Status](https://img.shields.io/badge/status-active%20development-orange.svg)]()
+[![Status](https://img.shields.io/badge/CLASSIFIED)]()
 
 </div>
 
@@ -45,25 +45,6 @@ Born from red team operations, its primary goal is undetectable credential dumpi
 | Anti-Detection | CPUID filter, MSR trap, TSC compensation, structure encryption |
 | Manager | User-mode tool for driver installation, startup, and status |
 | Agent | User-mode tool for sending commands and receiving dumps |
-
----
-
-## 🚀 Quick Start
-
-### Prerequisites
-
-- Windows 10/11 x64
-- Intel VT-x or AMD-V enabled in BIOS
-- Visual Studio 2022+ with Windows Driver Kit
-- Test signing mode enabled
-
-### Enable Test Mode
-
-bcdedit /set testsigning on
-bcdedit /set nointegritychecks on
-### Build & Deploy
-
-Build scripts are provided for driver compilation, test certificate generation, and signing. The Manager handles installation, startup, and status checks with a single keystroke.
 
 ---
 
